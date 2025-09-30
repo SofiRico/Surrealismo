@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artistas Surrealistas</title>
+    <link rel="stylesheet" href="surrealismo.css">
+</head>
+<body>
+    <!-- Formas geométricas de fondo -->
+    <div class="geometric-shape triangle floating" style="top: 10%; left: 5%; border-left: 20px solid transparent; border-right: 20px solid transparent; border-bottom: 35px solid #3498db;"></div>
+    <div class="geometric-shape circle drifting" style="top: 15%; right: 8%; width: 40px; height: 40px; background: #f39c12;"></div>
+    <div class="geometric-shape triangle floating" style="top: 25%; left: 80%; border-left: 15px solid transparent; border-right: 15px solid transparent; border-bottom: 25px solid #e67e22;"></div>
+    <div class="geometric-shape circle floating" style="top: 40%; left: 10%; width: 30px; height: 30px; background: #8b4513;"></div>
+    <div class="geometric-shape triangle drifting" style="top: 50%; right: 15%; border-left: 25px solid transparent; border-right: 25px solid transparent; border-bottom: 40px solid #3498db;"></div>
+    <div class="geometric-shape circle floating" style="top: 65%; left: 70%; width: 35px; height: 35px; background: #f1c40f;"></div>
+    <div class="geometric-shape triangle floating" style="top: 75%; left: 20%; border-left: 18px solid transparent; border-right: 18px solid transparent; border-bottom: 30px solid #e67e22;"></div>
+    <div class="geometric-shape circle drifting" style="top: 85%; right: 25%; width: 45px; height: 45px; background: #8b4513;"></div>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <ul class="nav-menu">
+                <li class="nav-item "><a href="index.html">HOME </a></li>
+                <li class="nav-item"> <a href="movimiento.html"  >MOVIMIENTO </a> </li>
+                <li class="nav-item active"> ARTISTAS </li>
+                <li class="nav-item"> <a href="obras.html">OBRAS </a></li>
+                <li class="nav-item"><a href="influencias.html">INFLUENCIAS</a></li>
+                <li class="nav-item"><a href="filosofia.html">FILOSOFÍA</a></li>
+            </ul>
+            <svg class="key-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path>
+            </svg>
+        </div>
+    </nav>
+<div class="main-content">
+        <!-- Título principal -->
+        <h1 class="title">ARTISTAS</h1>
+
+        <!-- Container de artistas -->
+        <div class="artists-container">
+            <!-- Salvador Dalí -->
+            <section class="artist-section">
+                <h2 class="artist-name">SALVADOR DALÍ</h2>
+                <div class="artist-content">
+                    <img src="https://www.cultura.gob.ar/media/uploads/dali1.jpg" alt="Salvador Dalí" class="artist-image">
+                    <p class="artist-text">
+                        Salvador Dalí fue un pintor español nacido en 1904. Dentro del surrealismo, Dalí es conocido por sus pinturas oníricas, llenas de simbolismo y elementos extraños. Su obra más famosa, 'La persistencia de la memoria', muestra relojes derretidos en un paisaje desolado, sugiriendo la relatividad del tiempo. Dalí fue un artista excéntrico e innovador, que siguió desafiando la lógica.
+                    </p>
+                </div>
+            </section>
+
+            <!-- René Magritte -->
+            <section class="artist-section">
+                <div class="artist-content reverse">
+                    <div class="artist-right-section">
+                        <h2 class="artist-name">RENÉ MAGRITTE</h2>
+                        <img src="https://www.renemagritte.org/assets/img/rene-magritte-photo.jpg" alt="René Magritte" class="artist-image">
+                    </div>
+                    <p class="artist-text">
+                        René Magritte fue un pintor belga nacido en 1898. Su estilo se caracteriza por representar objetos cotidianos en contextos inusuales. Una de sus obras más famosas es 'La trahison des images', que muestra una pipa con la inscripción 'Esto no es una pipa'. Magritte desafía la percepción y la relación entre palabras e imágenes. Su trabajo invita al espectador a cuestionar la realidad y a mirar más allá de lo evidente.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Max Ernst -->
+            <section class="artist-section">
+                <h2 class="artist-name">MAX ERNST</h2>
+                <div class="artist-content">
+                    <img src="https://d3tj81smxskx4e.cloudfront.net/_afBCaMoc9F56v-Ff4si9NBkNEZEhGmg_hnWpY28acA/s:2000:2000/rt:fit/sm:1/scp:1/q:75/fn:1260140-12114718_fullsize/czM6Ly9hdWt0aW9u/LXByb2R1Y3Rpb24v/aXRlbV9pbWFnZXMv/MTI2MDE0MC8xMjEx/NDcxOF9vcmlnaW5h/bC5qcGc" alt="Max Ernst" class="artist-image">
+                    <p class="artist-text">
+                        Max Ernst fue un artista alemán nacido en 1891. Fue uno de los fundadores del movimiento surrealista y experimentó con técnicas como el frottage y el collage. Su obra combina elementos de fantasía, ciencia ficción y mitología. Ernst exploró el subconsciente y lo irracional, creando mundos oníricos y criaturas fantásticas. Su estilo es muy variado, y su influencia en el arte moderno es profunda.
+                    </p>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+<footer class="footer">
+    <p>Donde lo imposible se vuelve realidad</p>
+    <a href="#contacto" class="contacto"> 
+        <svg class="eye-icon" viewBox="0 0 24 24"> 
+            <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/> 
+        </svg> 
+        <span>CONTACTO</span>            
+    </a>
+</footer>    
+<div class="contact-modal" id="contactModal">
+    <div class="contact-modal-content">
+        <button class="close-contact" id="closeContact">&times;</button>
+        <h2>Contacto</h2>
+        <form id="contactForm">
+            <label for="nombre">Nombre y Apellido</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="mail">Mail</label>
+            <input type="email" id="mail" name="mail" required>
+
+            <label for="telefono">Teléfono (opcional)</label>
+            <input type="tel" id="telefono" name="telefono">
+
+            <label for="consulta">Consulta</label>
+            <textarea id="consulta" name="consulta" rows="4" required></textarea>
+
+            <button type="submit" class="submit-btn">Enviar</button>
+        </form>
+    </div>
+</div>
+    <script>
+         // Abrir el formulario de contacto
+    document.querySelector('.contacto').addEventListener('click', function(e) {
+        e.preventDefault();
+        document.getElementById('contactModal').classList.add('active');
+    });
+
+    // Cerrar el formulario
+    document.getElementById('closeContact').addEventListener('click', function() {
+        document.getElementById('contactModal').classList.remove('active');
+    });
+
+    // Cerrar al hacer click fuera del contenido
+    document.getElementById('contactModal').addEventListener('click', function(e) {
+        if (e.target === this) this.classList.remove('active');
+    });
+
+    // Opcional: evitar recarga al enviar
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Consulta enviada. ¡Gracias!');
+        document.getElementById('contactModal').classList.remove('active');
+        this.reset();
+    });
+        
+    </script>
+</body>
+</html>

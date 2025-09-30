@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOVIMIENTO - Surrealismo</title>
+    <link rel="stylesheet" href="surrealismo.css">
+</head>
+<body class="movimiento-page">
+    <div class="geometric-shapes">
+        <div class="shape triangle-blue"></div>
+        <div class="shape triangle-orange"></div>
+        <div class="shape triangle-yellow"></div>
+        <div class="shape triangle-small-blue"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <ul class="nav-menu">
+                <li class="nav-item"> <a href="index.html"  >HOME</a></li>
+                <li class="nav-item active"> MOVIMIENTO </a> </li>
+                <li class="nav-item"> <a href="artistas.html">ARTISTAS </a></li>
+                <li class="nav-item"> <a href="obras.html">OBRAS </a></li>
+                <li class="nav-item"><a href="influencias.html">INFLUENCIAS</a></li>
+                <li class="nav-item"><a href="filosofia.html">FILOSOFÍA</a></li>
+            </ul>
+            <svg class="key-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="m21 2-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path>
+            </svg>
+        </div>
+    </nav>
+<div class="main-content">
+    <h1 class="title">MOVIMIENTO</h1>
+
+    <div class="content-container">
+        <section class="historia-section">
+            <h2>HISTORIA</h2>
+            <div class="historia-content">
+                <img class="portrait" src="https://m.media-amazon.com/images/M/MV5BNDI4Y2EzNjQtNzhmMi00MjVkLWI5MjgtODQ2Y2Q3ZTM1MzZlXkEyXkFqcGc@._V1_.jpg">
+                <div class="historia-text">
+                    El poeta André Breton publicó el Manifiesto Surrealista, proclamando una revolución artística que buscaba liberar la imaginación del yugo de la razón. Influenciado por el dadaísmo y las teorías psicoanalíticas de Sigmund Freud, el movimiento se propuso explorar el inconsciente, los sueños y lo irracional como fuentes legítimas de creación.
+                    <div class="melting-clock">
+                        <img src="https://i.ibb.co/CKyY8pVJ/image.png" alt="image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="paises-section">
+            <h2>PAÍSES</h2>
+            <p class="paises-text">
+                El surrealismo se originó en Francia. Pero, además, tiene una gran relevancia en España, México, Reino Unido y Estados Unidos.
+            </p>
+            <div class="countries-grid">
+                <div class="country-card country-paris">
+                    <p class="titulo-pais"> PARÍS </p>
+                    <img src="https://content.skyscnr.com/m/588ae6700d926641/original/GettyImages-178640523_doc.jpg?resize=1800px:1800px&quality=100" alt="París" class="paris-bg">
+                    
+                </div>
+                <div class="country-card country-mexico">
+                    <p class="titulo-pais">MÉXICO</p>
+                    <img src="https://nubesmgzdigital.com.ar/wp-content/uploads/2022/08/MEXICO-1024x696-1.jpg" alt="mexico" class="paris-bg">
+                </div>
+                <div class="country-card country-london">
+                    <p class="titulo-pais">LONDRES</p>
+                    <img src="https://www.revistadeck.com/wp-content/uploads/LondonI.jpg" alt="londres" class="paris-bg">
+                </div>
+                <div class="country-card country-newyork">
+                    <p class="titulo-pais">NUEVA YORK</p>
+                    <img src="https://www.planetware.com/photos-large/USNY/new-york-city-statue-of-liberty.jpg" alt="nueva york" class="paris-bg">
+                </div>
+            </div>
+        </section>
+    </div>
+</div>
+    <!-- Pie de página -->
+    <footer class="footer">
+    <p>Donde lo imposible se vuelve realidad</p>
+    <a href="#contacto" class="contacto"> 
+        <svg class="eye-icon" viewBox="0 0 24 24"> 
+            <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/> 
+        </svg> 
+        <span>CONTACTO</span>            
+    </a>
+</footer>
+    <div class="contact-modal" id="contactModal">
+    <div class="contact-modal-content">
+        <button class="close-contact" id="closeContact">&times;</button>
+        <h2>Contacto</h2>
+        <form id="contactForm">
+            <label for="nombre">Nombre y Apellido</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="mail">Mail</label>
+            <input type="email" id="mail" name="mail" required>
+
+            <label for="telefono">Teléfono (opcional)</label>
+            <input type="tel" id="telefono" name="telefono">
+
+            <label for="consulta">Consulta</label>
+            <textarea id="consulta" name="consulta" rows="4" required></textarea>
+
+            <button type="submit" class="submit-btn">Enviar</button>
+        </form>
+    </div>
+</div>
+    <script>
+         // Abrir el formulario de contacto
+    document.querySelector('.contacto').addEventListener('click', function(e) {
+        e.preventDefault();
+        document.getElementById('contactModal').classList.add('active');
+    });
+
+    // Cerrar el formulario
+    document.getElementById('closeContact').addEventListener('click', function() {
+        document.getElementById('contactModal').classList.remove('active');
+    });
+
+    // Cerrar al hacer click fuera del contenido
+    document.getElementById('contactModal').addEventListener('click', function(e) {
+        if (e.target === this) this.classList.remove('active');
+    });
+
+    // Opcional: evitar recarga al enviar
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Consulta enviada. ¡Gracias!');
+        document.getElementById('contactModal').classList.remove('active');
+        this.reset();
+    });
+        
+    </script>
+</body>
+</html>
